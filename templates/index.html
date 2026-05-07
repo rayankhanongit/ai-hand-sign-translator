@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Hand Sign Translator</title>
+
+    <style>
+
+        body{
+            background:#04143a;
+            text-align:center;
+            font-family:Arial;
+            color:white;
+            margin:0;
+            padding:0;
+        }
+
+        h1{
+            color:#38bdf8;
+            margin-top:20px;
+        }
+
+        .video-box{
+            margin-top:20px;
+        }
+
+        img{
+            width:900px;
+            border:5px solid #38bdf8;
+            border-radius:15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>AI Hand Sign Translator</h1>
+
+    <div class="video-box">
+
+        <img src="{{ url_for('video_feed') }}">
+
+    </div>
+
+</body>
+
+</html>
